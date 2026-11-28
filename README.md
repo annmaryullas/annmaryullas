@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**annmaryullas/annmaryullas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ann Mary Ullas 👋
 
-Here are some ideas to get you started:
+🎓 BCA Graduate | 🔐 Aspiring Cybersecurity Professional | 🛡️ Exploring Defensive & Offensive Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 Computer Applications graduate passionate about technology
+- 🔐 Currently pursuing cybersecurity training (OCSP)
+- 🌱 Learning networking, Linux, Kali Linux and cybersecurity fundamentals
+- 🛡️ Interested in SOC operations, VAPT and penetration testing
+- 🚀 Exploring cybersecurity tools and hands-on labs to strengthen my technical skills
+- 💻 Background in Python, Django and web development
+
+## Technical Skills
+- Programming: Python, PHP, Java, C, C++
+- Web Development: HTML, CSS, JavaScript, Django
+- Database: MySQL
+- Operating Systems: Windows, Linux, Kali Linux
+- Networking: Networking Fundamentals, TCP/IP Fundamentals
+- Cybersecurity: Cybersecurity Fundamentals, Security Concepts
+  
+ ## Currently Learning
+- Network Security & Network Traffic Analysis
+- Linux for Cybersecurity
+- Reconnaissance & Enumeration
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- Cybersecurity Tools & Practical Labs
+- Security Operations Centre (SOC) Fundamentals
+
+## Training & Certifications
+- 🛡️ OCSP — Cybersecurity Training (In Progress)
+- 💻 Python–Django Internship — Gentrius Solutions
+- 🤖 Generative AI Workshop — IIT Delhi Alumni
+- 🐍 Python for Data Science — NPTEL, IIT Madras
+- ☁️ Cloud Computing & Data Analytics Workshop — IBM SkillsBuild
+- 🌐 MERN Stack Development Workshop — Techmaghi
+- 🏥 Care Connect — Project Completion (PHP & MySQL)
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/ann-mary-ullas-b22b7134b/)
+
